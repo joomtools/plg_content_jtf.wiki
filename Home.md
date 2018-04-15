@@ -1,1 +1,4 @@
-# Welcome to the plg_content_jtf wiki!
+# JT-Formulator Wiki!
+[[Deutsch|Was ist JT-Formulator]]
+
+[[English]]
